@@ -1,7 +1,7 @@
 # Hi there 👋
 
 ## 关于我
-<img align="right" width="200" src="./image/right.png"/>
+<!-- <img align="right" width="200" src="./image/right.jpg"/> -->
 
 - 🔭 目前从事：Linux C++、Python开发
 - 🌱 正在学习：Go
