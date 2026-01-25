@@ -2,6 +2,7 @@
 
 ## 关于我
 <img align="right" width="200" src="./image/right.png"/>
+
 - 🔭 目前从事：Linux C++、Python开发
 - 🌱 正在学习：Go
 - 💬 可以交流：储能EMS、电力技术、工业物联网、开源项目
