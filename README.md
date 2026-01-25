@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**600888/600888** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 关于我
+- 🔭 目前从事：Linux C++、Python开发
+- 🌱 正在学习：Go
+- 💬 可以交流：储能EMS、电力技术、工业物联网、开源项目
+- 📫 联系方式：1755696012@qq.com
 
-Here are some ideas to get you started:
+## 技术栈
+<img align="right" width="200" src="./image/right.png"/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Language](https://skillicons.dev/icons?i=cpp,python,go&theme=light)](https://skillicons.dev)
+
+[![Database](https://skillicons.dev/icons?i=mysql,sqlite,redis,mongodb&theme=light)](https://skillicons.dev)
+
+[![Framework](https://skillicons.dev/icons?i=vue,electron&theme=light)](https://skillicons.dev)
+
+[![Other](https://skillicons.dev/icons?i=git,linux,docker,nginx&theme=light)](https://skillicons.dev)
+
+<div> 
+  <img height="160px"  src="https://github-readme-stats.vercel.app/api?username=600888&show_icons=true&theme=transparent" alt="chairc" />
+  <img height="160px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=600888&layout=compact&hide=c%2B%2B,cmake&theme=transparent" art="Top Langs" />
+</div>
+
+## 联系我
+- [GitHub](https://github.com/600888)
