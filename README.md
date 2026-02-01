@@ -27,4 +27,5 @@
 </div>
 
 ## 联系我
-- [GitHub](https://github.com/600888)
+- QQ：1755696012
+- 微信：axaxax13579
