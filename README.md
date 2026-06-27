@@ -7,7 +7,7 @@
 - gitee：[https://gitee.com/chen-dongyu123](https://gitee.com/chen-dongyu123)
 
 - 🔭 目前从事：Linux C++、Python开发
-- 🌱 正在学习：Go
+- 🌱 正在学习：Go、Rust
 - 💬 可以交流：储能EMS、电力技术、工业物联网、开源项目
 - 📫 联系方式：1755696012@qq.com
 
