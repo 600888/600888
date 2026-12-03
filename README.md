@@ -5,6 +5,7 @@
 - 博客：[https://blog.csdn.net/QAZ600888](https://blog.csdn.net/QAZ600888)
 - 力扣：[https://leetcode.cn/u/niu-mou-d](https://leetcode.cn/u/niu-mou-d)
 - gitee：[https://gitee.com/chen-dongyu123](https://gitee.com/chen-dongyu123)
+- B站：[https://space.bilibili.com/285025635](https://space.bilibili.com/285025635)
 
 - 🔭 目前从事：Linux C++、Python开发
 - 🌱 正在学习：Go、Rust
